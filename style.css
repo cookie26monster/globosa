@@ -134,6 +134,22 @@ p {
     gap: 5px;
 }
 
+@media (max-width: 480px) {
+    .tabs {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .wp { display: none; }
+    .logo {
+        font-size: 10px;    
+    }
+    h1 {
+        font-size: 35px;
+    }
+    p {
+        font-size: 15px;
+    }
+}
 @media (max-width: 600px) {
     .tabs {
         flex-wrap: wrap;
@@ -141,8 +157,16 @@ p {
     }
     .wp { display: none; }
     .logo {
-        font-size: 40px;
-        letter-spacing: 2px;
+        font-size: 20px;
+        letter-spacing: 1px;
+        text-align: center;
+    }
+    .logo-area {
+        flex-direction: column;
+        gap: 0px;
+    }
+    .logo-area img {
+        width: 110px;
     }
     h1 {
         font-size: 35px;
@@ -156,14 +180,14 @@ p {
     .wp { display: none; }
     .logo {
         font-size: 50px;
-        letter-spacing: 4px;
+        letter-spacing: 2px;
     }
     .logo-area {
         flex-direction: column;
         gap: 0px;
     }
     .logo-area img {
-        width: 120px;
+        width: 110px;
     }
     h1 {
         font-size: 40px;
